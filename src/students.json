@@ -1,0 +1,166 @@
+[
+    {
+        "id": "MT5908",
+        "name": "Maria Todorova",
+        "email": "mt5908@aubg.edu",
+        "major": "Computer Science",
+        "grades": {
+            "COS3040": 95.0,
+            "MAT2001": 88.0
+        },
+        "gpa": 3.66
+    },
+    {
+        "id": "AB1234",
+        "name": "John Smith",
+        "email": "js1234@aubg.edu",
+        "major": "Business Administration",
+        "grades": {
+            "BUS1001": 78.0,
+            "MAT1001": 82.0
+        },
+        "gpa": 3.2
+    },
+    {
+        "id": "CD5678",
+        "name": "Elena Ivanova",
+        "email": "ei5678@aubg.edu",
+        "major": "Computer Science",
+        "grades": {
+            "COS3040": 90.0,
+            "MAT2001": 88.0,
+            "CSC4001": 92.0
+        },
+        "gpa": 3.6,
+        "thesis_title": "Deep Learning for Stock Prediction",
+        "research_area": "Machine Learning",
+        "advisor": "Dr. Brown"
+    },
+    {
+        "id": "EF9012",
+        "name": "Nikolay Petrov",
+        "email": "np9012@aubg.edu",
+        "major": "Economics",
+        "grades": {
+            "ECO2001": 85.0,
+            "STA2001": 89.0
+        },
+        "gpa": 3.48,
+        "thesis_title": "Behavioral Biases in Markets",
+        "research_area": "Behavioral Economics",
+        "advisor": "Prof. Ivanov"
+    },
+    {
+        "id": "GH3456",
+        "name": "Anna Georgieva",
+        "email": "ag3456@aubg.edu",
+        "major": "Computer Science",
+        "grades": {
+            "COS3040": 87.0,
+            "INF1101": 91.0
+        },
+        "gpa": 3.56
+    },
+    {
+        "id": "IJ7890",
+        "name": "Peter Dimitrov",
+        "email": "pd7890@aubg.edu",
+        "major": "Economics",
+        "grades": {
+            "ECO2001": 76.0,
+            "STA2001": 84.0
+        },
+        "gpa": 3.2
+    },
+    {
+        "id": "KL1122",
+        "name": "Simona Koleva",
+        "email": "sk1122@aubg.edu",
+        "major": "Journalism and Mass Communication",
+        "grades": {
+            "JMC2001": 89.0,
+            "ENG1001": 93.0
+        },
+        "gpa": 3.64
+    },
+    {
+        "id": "MN3344",
+        "name": "Daniel Ivanov",
+        "email": "di3344@aubg.edu",
+        "major": "Business Administration",
+        "grades": {
+            "BUS1001": 81.0,
+            "BUS3002": 74.0
+        },
+        "gpa": 3.1
+    },
+    {
+        "id": "OP5566",
+        "name": "Valentina Markova",
+        "email": "vm5566@aubg.edu",
+        "major": "Computer Science",
+        "grades": {
+            "COS3040": 92.0,
+            "CSC4001": 95.0
+        },
+        "gpa": 3.74,
+        "thesis_title": "Natural Language Processing for Bulgarian",
+        "research_area": "Natural Language Processing",
+        "advisor": "Dr. Petrova"
+    },
+    {
+        "id": "QR7788",
+        "name": "Georgi Stoyanov",
+        "email": "gs7788@aubg.edu",
+        "major": "Business Administration",
+        "grades": {
+            "BUS3002": 88.0,
+            "ECO2001": 82.0
+        },
+        "gpa": 3.4,
+        "thesis_title": "Startup Financing in Emerging Markets",
+        "research_area": "Entrepreneurship",
+        "advisor": "Dr. Novak"
+    },
+    {
+        "id": "ST9900",
+        "name": "Ivaylo Angelov",
+        "email": "ia9900@aubg.edu",
+        "major": "Economics",
+        "grades": {
+            "ECO3002": 90.0,
+            "STA2001": 86.0
+        },
+        "gpa": 3.52,
+        "thesis_title": "Exchange Rate Volatility in the Balkans",
+        "research_area": "Macroeconomics",
+        "advisor": "Prof. Dimitrov"
+    },
+    {
+        "id": "UV2244",
+        "name": "Kristina Hristova",
+        "email": "kh2244@aubg.edu",
+        "major": "Political Science",
+        "grades": {
+            "POS2001": 88.0,
+            "JMC2001": 91.0
+        },
+        "gpa": 3.58,
+        "thesis_title": "Disinformation and Social Media",
+        "research_area": "Political Communication",
+        "advisor": "Prof. Carter"
+    },
+    {
+        "id": "LA1000",
+        "name": "Minko Test",
+        "email": "mnaaa@aubg.edu",
+        "major": "Business Adnminitartion",
+        "grades": {
+            "BUS2000": 90.0
+        },
+        "gpa": 3.6,
+        "thesis_title": "Test",
+        "research_area": "Lalala",
+        "advisor": "TestAdvisor"
+    }
+]

@@ -1,0 +1,13 @@
+type,id,name,email,major,thesis_title,research_area,advisor,courses
+student,MT5908,Maria Todorova,mt5908@aubg.edu,Computer Science,,,,"COS3040:95;MAT2001:88"
+student,AB1234,John Smith,js1234@aubg.edu,Business Administration,,,,"BUS1001:78;MAT1001:82"
+grad,CD5678,Elena Ivanova,ei5678@aubg.edu,Computer Science,"Deep Learning for Stock Prediction","Machine Learning","Dr. Brown","COS3040:90;MAT2001:88;CSC4001:92"
+grad,EF9012,Nikolay Petrov,np9012@aubg.edu,Economics,"Behavioral Biases in Markets","Behavioral Economics","Prof. Ivanov","ECO2001:85;STA2001:89"
+student,GH3456,Anna Georgieva,ag3456@aubg.edu,Computer Science,,,,"COS3040:87;INF1101:91"
+student,IJ7890,Peter Dimitrov,pd7890@aubg.edu,Economics,,,,"ECO2001:76;STA2001:84"
+student,KL1122,Simona Koleva,sk1122@aubg.edu,Journalism and Mass Communication,,,,"JMC2001:89;ENG1001:93"
+student,MN3344,Daniel Ivanov,di3344@aubg.edu,Business Administration,,,,"BUS1001:81;BUS3002:74"
+grad,OP5566,Valentina Markova,vm5566@aubg.edu,Computer Science,"Natural Language Processing for Bulgarian","Natural Language Processing","Dr. Petrova","COS3040:92;CSC4001:95"
+grad,QR7788,Georgi Stoyanov,gs7788@aubg.edu,Business Administration,"Startup Financing in Emerging Markets","Entrepreneurship","Dr. Novak","BUS3002:88;ECO2001:82"
+grad,ST9900,Ivaylo Angelov,ia9900@aubg.edu,Economics,"Exchange Rate Volatility in the Balkans","Macroeconomics","Prof. Dimitrov","ECO3002:90;STA2001:86"
+grad,UV2244,Kristina Hristova,kh2244@aubg.edu,Political Science,"Disinformation and Social Media","Political Communication","Prof. Carter","POS2001:88;JMC2001:91"
